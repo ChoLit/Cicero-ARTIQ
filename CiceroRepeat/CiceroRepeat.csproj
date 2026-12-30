@@ -1,0 +1,25 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{19C6F51E-0141-4F17-8445-0F0E9A48FF25}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CiceroRepeat</RootNamespace>
+    <AssemblyName>CiceroRepeat</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+    <DebugSymbols Condition="'$(Configuration)'=='Debug'">true</DebugSymbols>
+    <DefineConstants Condition="'$(Configuration)'=='Debug'">DEBUG;TRACE</DefineConstants>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="RepeatLink.cs" />
+<Reference Include="System" />
+<ProjectReference Include="..\DataStructures\DataStructures.csproj"><Project>{07B67011-62AB-43E3-80F6-E00BCBFF8558}</Project><Name>DataStructures</Name></ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
