@@ -12,3 +12,5 @@ Independent derivative maintained by ChoLit, based on Cicero-FastRepeat v4.2.0-r
 - New client title and sunglasses icon. The public client logs to files without bundling third-party database or device drivers.
 
 This is a release candidate. Offline simulation and compilation cannot certify physical outputs, reaction times or phase coherence. See docs/Commissioning.md before connecting.
+
+RC2 package 1 fixes the configuration file checksum for GitHub ZIP downloads and pins LF line endings. The client and libraries are unchanged.

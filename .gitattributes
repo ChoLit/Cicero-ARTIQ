@@ -1,0 +1,4 @@
+ReleaseBuilds/Cicero/*.config text eol=lf
+ReleaseBuilds/SHA256SUMS.txt text eol=lf
+*.exe binary
+*.dll binary
